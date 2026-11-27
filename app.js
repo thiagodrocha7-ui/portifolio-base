@@ -1,9 +1,9 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
+        "corPrimaria": "#eb2525",
         "corFundo": "#0f172a",
         "corCard": "#1e293b",
-        "corTexto": "#f8fafc"
+        "corTexto": "red"
     },
     "perfil": {
         "nome": "Thiago Davi",

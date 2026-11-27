@@ -1,6 +1,6 @@
 :root {
     --cor-primaria: #2563eb;
-    --cor-fundo: #0f172a;
+    --cor-fundo: hsl(344, 100%, 45%);
     --cor-card: #1e293b;
     --cor-texto: #f8fafc;
     --cor-muted: #94a3b8;
